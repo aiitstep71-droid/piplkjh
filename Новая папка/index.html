@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лист — библиотека</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Лист<span>.</span></a>
+      <nav class="nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#week">Книга недели</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <p class="eyebrow">Библиотека</p>
+      <h1>Найдите книгу по душе.</h1>
+      <p class="hero-text">Большие истории начинаются с одной страницы.</p>
+    </section>
+
+    <section class="featured container" id="week">
+      <div class="featured-content">
+        <p class="eyebrow">Книга недели</p>
+        <h2>
+          <button class="featured-summary-button" type="button" data-summary="summaries/vy-konechno-shutite-mister-fejnman.txt" data-author="Ричард Фейнман">Вы, конечно, шутите, мистер Фейнман!</button>
+        </h2>
+        <p class="author">Ричард Фейнман</p>
+        <p class="description">Живые и остроумные истории о науке, любопытстве и радости открытий.</p>
+        <a class="button" href="#catalog">Смотреть книгу</a>
+      </div>
+      <img class="featured-image" src="images/images.jpg" alt="Обложка книги «Вы, конечно, шутите, мистер Фейнман!»">
+    </section>
+
+    <section class="catalog container" id="catalog">
+      <div class="filter-bar" id="category-filters" aria-label="Фильтр по категориям"></div>
+      <div class="section-header">
+        <h2>Каталог</h2>
+        <a href="#catalog">Все книги</a>
+      </div>
+
+      <div class="book-grid">
+        <article class="book-card">
+          <div class="book-cover">
+            <img src="images/images (1).jpg" alt="Прощание с Матёрой" loading="lazy">
+          </div>
+          <p class="book-category">Русская проза</p>
+          <h3><button class="book-summary-button" type="button" data-summary="summaries/proshanie-s-materoi.txt">Прощание с Матёрой</button></h3>
+          <p class="book-author">Валентин Распутин</p>
+        </article>
+
+        <article class="book-card">
+          <div class="book-cover">
+            <img src="images/images (2).jpg" alt="Великий Гэтсби" loading="lazy">
+          </div>
+          <p class="book-category">Мировая классика</p>
+          <h3><button class="book-summary-button" type="button" data-summary="summaries/velikiy-getsbi.txt">Великий Гэтсби</button></h3>
+          <p class="book-author">Фрэнсис Скотт Фицджеральд</p>
+        </article>
+
+        <article class="book-card">
+          <div class="book-cover">
+            <img src="images/images (3).jpg" alt="Гарри Поттер и философский камень" loading="lazy">
+          </div>
+          <p class="book-category">Приключения</p>
+          <h3><button class="book-summary-button" type="button" data-summary="summaries/garri-potter-i-filosofskiy-kamen.txt">Гарри Поттер и философский камень</button></h3>
+          <p class="book-author">Дж. К. Роулинг</p>
+        </article>
+
+        <article class="book-card">
+          <div class="book-cover">
+            <img src="images/images (4).jpg" alt="Приключения Тома Сойера" loading="lazy">
+          </div>
+          <p class="book-category">Приключения</p>
+          <h3><button class="book-summary-button" type="button" data-summary="summaries/prikljuchenija-toma-sojera.txt">Приключения Тома Сойера</button></h3>
+          <p class="book-author">Марк Твен</p>
+        </article>
+
+        <article class="book-card">
+          <div class="book-cover">
+            <img src="images/images (5).jpg" alt="Убийство в Восточном экспрессе" loading="lazy">
+          </div>
+          <p class="book-category">Детектив</p>
+          <h3><button class="book-summary-button" type="button" data-summary="summaries/ubiystvo-v-vostochnom-ekspresse.txt">Убийство в Восточном экспрессе</button></h3>
+          <p class="book-author">Агата Кристи</p>
+        </article>
+
+        <article class="book-card">
+          <div class="book-cover">
+            <img src="images/images (6).jpg" alt="Преступление и наказание" loading="lazy">
+          </div>
+          <p class="book-category">Мировая классика</p>
+          <h3><button class="book-summary-button" type="button" data-summary="summaries/prestuplenie-i-nakazanie.txt">Преступление и наказание</button></h3>
+          <p class="book-author">Фёдор Достоевский</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="summary-modal" id="summary-modal" role="dialog" aria-modal="true" aria-labelledby="summary-modal-title" hidden>
+    <div class="summary-modal-backdrop" data-summary-close></div>
+    <article class="summary-modal-card">
+      <button class="summary-modal-close" type="button" aria-label="Закрыть краткое содержание" data-summary-close>&times;</button>
+      <p class="eyebrow">Краткое содержание</p>
+      <h2 id="summary-modal-title"></h2>
+      <p class="summary-modal-author"></p>
+      <div class="summary-modal-text" aria-live="polite"></div>
+    </article>
+  </div>
+
+  <footer class="footer container">
+    <a class="logo" href="#">Лист<span>.</span></a>
+    <p>Библиотека историй</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
